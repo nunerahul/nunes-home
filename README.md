@@ -19,4 +19,11 @@ Sean Galt inspired sage and stone glass, one lime accent, dotted gauges
 
 React, Python, Docker, Home Assistant, TeslaMate, n8n, PostgreSQL, Cloudflare Tunnel
 
+## Screenshots
+
+![The login page](screenshots/login.png)
+![The dashboard](screenshots/dashboard.png)
+![Timesheet](screenshots/timesheet.png)
+![Files](screenshots/files.png)
+
 Built by Rahul Nune in Melbourne. Book a call: https://cal.com/rahul-nune-qvdyxd/nunerahul
